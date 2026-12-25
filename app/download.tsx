@@ -50,7 +50,7 @@ const AUDIO_QUALITIES = [
     { value: "9", label: "Small (~64 kbps)" },
 ];
 
-const API_BASE = "http://localhost:3000";
+const API_BASE = "https://video-downloader-y8z9.onrender.com";
 
 export default function DownloadPage() {
     const [url, setUrl] = useState("");
